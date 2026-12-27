@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12"><title>VONREX AI STUDIO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">V</div><div><b>VONREX</b><small>AI STUDIO</small></div></div>
+  <button class="new" id="newChat">＋ محادثة جديدة</button>
+  <p class="label">مساحة العمل</p>
+  <button class="nav active" data-view="chat">◈　المحادثة</button>
+  <button class="nav" data-view="files">▤　مدير الملفات</button>
+  <button class="nav" data-view="editor">⌘　محرر الأكواد</button>
+  <div class="sidebar-foot"><i></i> مساحة العمل جاهزة</div>
+</aside>
+<main>
+<header><button id="menu" class="menu">☰</button><div class="crumb">VONREX <span>/</span> <b id="pageTitle">المحادثة</b></div><span class="model">● OpenRouter · Free</span></header>
+<section class="view active" id="chat">
+  <div class="welcome" id="welcome">
+    <div class="eyebrow">✦ YOUR AI WORKSPACE</div>
+    <h1>أهلاً بك في <em>VONREX</em></h1>
+    <p>مساحة واحدة للتفكير والبرمجة وفهم مشاريعك.</p>
+    <div class="cards">
+      <button class="card" data-prompt="ساعدني أبني مشروعًا من الصفر"><b>⌘ بناء مشروع</b><small>حوّل فكرتك إلى خطوات واضحة</small></button>
+      <button class="card" data-prompt="اشرح لي هذا الكود بطريقة سهلة"><b>⌁ فهم الأكواد</b><small>شرح وتنظيم ومراجعة</small></button>
+      <button class="card" data-prompt="اقترح هيكل ملفات لمشروع ويب"><b>▤ تنظيم الملفات</b><small>خطط لبنية مشروعك</small></button>
+    </div>
+  </div>
+  <div id="messages" class="messages"></div>
+  <form id="chatForm" class="composer">
+    <textarea id="prompt" rows="1" placeholder="اكتب رسالتك إلى VONREX..."></textarea>
+    <div class="compose-bottom"><span>Enter للإرسال · Shift + Enter لسطر جديد</span><button>إرسال ↗</button></div>
+  </form>
+  <div class="fineprint">لا تضع كلمات مرور أو مفاتيح API داخل المحادثة.</div>
+</section>
+<section class="view tool" id="files">
+  <div class="heading"><div class="eyebrow">PROJECT WORKSPACE</div><h2>مدير الملفات</h2><p>أضف ملفات مشروعك لعرضها في مساحة العمل.</p></div>
+  <label class="drop" id="drop"><strong>⇧</strong><b>اضغط لاختيار الملفات أو اسحبها هنا</b><small>ZIP · JS · JSON · HTML · CSS · TXT</small><input type="file" id="filePicker" multiple hidden></label>
+  <div id="fileList" class="file-list">لم تتم إضافة ملفات بعد.</div>
+</section>
+<section class="view tool" id="editor">
+  <div class="heading"><div class="eyebrow">CODE WORKSPACE</div><h2>محرر الأكواد</h2><p>اكتب كودك واحفظه كملف على جهازك.</p></div>
+  <div class="editor"><div class="editor-head"><span>● ● ●</span><input id="filename" value="untitled.js" aria-label="اسم الملف"></div><textarea id="code" dir="ltr" spellcheck="false" placeholder="// اكتب الكود هنا..."></textarea></div>
+  <button class="save" id="save">حفظ وتنزيل الملف</button>
+</section>
+</main></div><div id="toast"></div><script src="/app.js"></script>
+</body></html>
